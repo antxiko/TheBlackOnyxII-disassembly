@@ -1,0 +1,91 @@
+0x4010   # INIT
+0x9271   # de la tabla 9267h
+0x9275   # de la tabla 9267h
+0x927C   # de la tabla 9267h
+0x9286   # de la tabla 9267h
+0x9293   # de la tabla 9267h
+0x5BD8   # de la tabla 5BB8h
+0x5BD9   # de la tabla 5BB8h
+0x5BDA   # de la tabla 5BB8h
+0x5BDF   # de la tabla 5BB8h
+0x5BE0   # de la tabla 5BB8h
+0x5BE1   # de la tabla 5BB8h
+0x5BE2   # de la tabla 5BB8h
+0x5BE3   # de la tabla 5BB8h
+0x5BED   # de la tabla 5BB8h
+0x5BEE   # de la tabla 5BB8h
+0x7F39   # de la tabla 7F2Bh
+0x7F3F   # de la tabla 7F2Bh
+0x7F4D   # de la tabla 7F2Bh
+0x7F53   # de la tabla 7F2Bh
+0x5E4C   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x5E94   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x60B0   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x60BB   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x64B8   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x65CF   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x6737   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x68E1   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x6BE1   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x6D78   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x6F91   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x717B   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7371   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7378   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x737F   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7386   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x738D   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7394   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x739B   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x73A2   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x73A9   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x73B0   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x73B1   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x73B8   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x73BF   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x73C6   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x73CD   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x73DA   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x73E1   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x74D5   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x74DC   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x74E3   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x74EA   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x75CE   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x770E   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7715   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x771C   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7723   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x772A   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7731   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7738   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x773F   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7746   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x774D   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7754   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x775B   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7762   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7769   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7770   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7777   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x777E   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7785   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x778C   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7796   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x779D   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x77A4   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x77AB   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x77B0   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x77EE   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x77FE   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x7805   # de la tabla 5C1Bh: que pasa en cada casilla del pueblo
+0x47DE   # nadie lo llama
+0x63A3   # nadie lo llama
+0x6F06   # nadie lo llama
+0x91EF   # nadie lo llama
+0x4A60   # nadie lo llama
+0x839E   # nadie lo llama
+0x849F   # nadie lo llama
+0x8575   # nadie lo llama
+0x8A52   # nadie lo llama
+0x920F   # nadie lo llama

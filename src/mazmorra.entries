@@ -1,0 +1,85 @@
+0x4000   # entra desde el pueblo, con los bancos 2 y 3
+0x975F   # de la tabla 9755h
+0x9766   # de la tabla 9755h
+0x9773   # de la tabla 9755h
+0x9786   # de la tabla 9755h
+0x979F   # de la tabla 9755h
+0x601B   # de la tabla 5ECEh
+0x6041   # de la tabla 5ECEh
+0x60B6   # de la tabla 5ECEh
+0x60C4   # de la tabla 5ECEh
+0x6147   # de la tabla 5ECEh
+0x614D   # de la tabla 5ECEh
+0x6162   # de la tabla 5ECEh
+0x6168   # de la tabla 5ECEh
+0x6170   # de la tabla 5ECEh
+0x6176   # de la tabla 5ECEh
+0x620B   # de la tabla 5ECEh
+0x6211   # de la tabla 5ECEh
+0x6220   # de la tabla 5ECEh
+0x622F   # de la tabla 5ECEh
+0x802B   # de la tabla 800Bh
+0x8036   # de la tabla 800Bh
+0x8051   # de la tabla 800Bh
+0x80B9   # de la tabla 800Bh
+0x810E   # de la tabla 800Bh
+0x8153   # de la tabla 800Bh
+0x82BE   # de la tabla 800Bh
+0x82C2   # de la tabla 800Bh
+0x8404   # de la tabla 800Bh
+0x846E   # de la tabla 800Bh
+0x8500   # de la tabla 800Bh
+0x8512   # de la tabla 800Bh
+0x8524   # de la tabla 800Bh
+0x793C   # de la tabla 78DAh
+0x7958   # de la tabla 78DAh
+0x79AE   # de la tabla 78DAh
+0x79FE   # de la tabla 78DAh
+0x7A4F   # de la tabla 78DAh
+0x7C44   # de la tabla 78DAh
+0x7CA1   # de la tabla 78DAh
+0x7CB8   # de la tabla 78DAh
+0x7CC1   # de la tabla 78DAh
+0x7CFE   # de la tabla 78DAh
+0x7D6D   # de la tabla 78DAh
+0x7DA5   # de la tabla 78DAh
+0x7DFD   # de la tabla 78DAh
+0x7EDD   # de la tabla 78DAh
+0x7F96   # de la tabla 78DAh
+0x4E42   # de la tabla 7194h
+0x71B4   # de la tabla 7194h
+0x71B5   # de la tabla 7194h
+0x71D8   # de la tabla 7194h
+0x71E3   # de la tabla 7194h
+0x72CE   # de la tabla 7194h
+0x7458   # de la tabla 7194h
+0x802B   # de la tabla 7194h
+0x8036   # de la tabla 7194h
+0x80B9   # de la tabla 7194h
+0x810E   # de la tabla 7194h
+0x846E   # de la tabla 7194h
+0x8CC4   # de la tabla 8CB6h
+0x8CCA   # de la tabla 8CB6h
+0x8CD8   # de la tabla 8CB6h
+0x8CDE   # de la tabla 8CB6h
+0x74E2   # el rubi: no lo llama nadie directamente; ver 7458h
+0x7561   # de la anterior
+0x8525   # las escaleras
+0x4DD1   # nadie lo llama
+0x520C   # nadie lo llama
+0x85BD   # nadie lo llama
+0x470B   # nadie lo llama
+0x9DC4   # nadie lo llama
+0x9402   # nadie lo llama
+0x74E2   # de la tabla 7194h
+0x751A   # de la tabla 7194h
+0x4E42   # de la tabla 7194h
+0x4E42   # de la tabla 7194h
+0x8432   # nadie lo llama
+0x8551   # nadie lo llama
+0x8553   # nadie lo llama
+0x8559   # nadie lo llama
+0x912F   # nadie lo llama
+0x9230   # nadie lo llama
+0x92F5   # nadie lo llama
+0x849A   # del piso 2: se llega por un JR dentro de los datos

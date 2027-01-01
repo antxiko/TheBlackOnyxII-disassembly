@@ -1,0 +1,3 @@
+0x4013 0x4300   # dibujos
+0xA1E4 0xC000   # datos
+0x4000 0x4010   # la cabecera: el JP 4000h va con el banco 2 puesto

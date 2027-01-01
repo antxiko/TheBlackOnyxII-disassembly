@@ -1,0 +1,99 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Black Onyx II - commented disassembly</title>
+<style>
+:root{--tinta:#cfd0d4;--suave:#83868f;--fondo:#000;--panel:#0c0e13;--linea:#23262e;
+  --rojo:#ff897d;--cyan:#65dbef;--verde:#3eb849;--oro:#ded087}
+@media (prefers-color-scheme:light){:root{--tinta:#191a1e;--suave:#5a5d66;--fondo:#e9e7e1;
+  --panel:#f7f6f2;--linea:#d0cdc5;--rojo:#b23f34;--cyan:#1c6b7c;--verde:#2b7734;--oro:#8a7420}}
+:root[data-theme="dark"]{--tinta:#cfd0d4;--suave:#83868f;--fondo:#000;--panel:#0c0e13;
+  --linea:#23262e;--rojo:#ff897d;--cyan:#65dbef;--verde:#3eb849;--oro:#ded087}
+:root[data-theme="light"]{--tinta:#191a1e;--suave:#5a5d66;--fondo:#e9e7e1;--panel:#f7f6f2;
+  --linea:#d0cdc5;--rojo:#b23f34;--cyan:#1c6b7c;--verde:#2b7734;--oro:#8a7420}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--tinta);padding:0 1.25rem 6rem;
+  font:15px/1.7 ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.w{max-width:1120px;margin:0 auto}
+.n{max-width:68ch}
+h1,h2,h3,h4{font-weight:400;text-wrap:balance}
+a{color:var(--cyan)}
+img{image-rendering:pixelated;max-width:100%;height:auto;display:block}
+header.top{display:flex;flex-direction:column;align-items:center;gap:1.5rem;
+  padding:4rem 0 2rem;text-align:center}
+header.top img{width:min(100%,642px)}
+.claim{max-width:60ch;color:var(--suave);font-size:1.05rem}
+.claim b{color:var(--tinta);font-weight:400}
+.ficha{display:flex;flex-wrap:wrap;justify-content:center;gap:0 1.5rem;width:100%;
+  font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--suave);
+  border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);padding:.85rem 0}
+.ficha b{color:var(--rojo);font-weight:400}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:center;padding:1.25rem 0;
+  font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+nav a{color:var(--suave);text-decoration:none;border-bottom:1px solid transparent}
+nav a:hover,nav a:focus{color:var(--tinta);border-bottom-color:var(--rojo)}
+nav.docs{border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);
+  margin-bottom:1rem}
+section{margin-top:4.5rem;scroll-margin-top:1rem}
+section>h2{font-size:1rem;letter-spacing:.1em;text-transform:uppercase;
+  border-left:3px solid var(--rojo);padding-left:.9rem;margin:0 0 1.5rem}
+.cifras{display:grid;gap:1px;background:var(--linea);border:1px solid var(--linea);
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.cifra{background:var(--panel);padding:1.1rem}
+.cifra b{display:block;font-size:1.7rem;color:var(--oro);font-weight:400;
+  font-variant-numeric:tabular-nums;line-height:1.2}
+.cifra span{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--suave)}
+.hall{border-top:1px solid var(--linea);padding-top:1.75rem;margin-top:2.5rem}
+.hall:first-of-type{border-top:0;padding-top:0;margin-top:0}
+.hall h3{margin:0 0 .75rem;font-size:1.15rem;color:var(--rojo)}
+.hall h4{color:var(--oro);margin:1.5rem 0 .5rem;font-size:.95rem}
+.hall p{margin:0 0 1rem}
+pre.asm{background:var(--panel);border-left:2px solid var(--verde);margin:1.25rem 0;
+  padding:1rem 1.1rem;overflow-x:auto;font-size:13px;line-height:1.6;color:var(--tinta)}
+.par{display:grid;gap:1.25rem;grid-template-columns:1fr}
+@media(min-width:820px){.par{grid-template-columns:1fr 1fr}}
+.par figure{margin:0}
+table{border-collapse:collapse;width:100%;margin:1.25rem 0;font-size:13px;display:block;
+  overflow-x:auto}
+th,td{text-align:left;padding:.5rem .75rem;border-bottom:1px solid var(--linea)}
+th{color:var(--suave);font-weight:400;font-size:11px;letter-spacing:.07em;text-transform:uppercase}
+td.num{font-variant-numeric:tabular-nums;color:var(--oro)}
+.nivel{margin-top:2rem}
+.nivel h3{margin:0 0 .9rem;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase}
+.nivel em{color:var(--cyan);font-style:normal}
+.sep{color:var(--suave);margin:0 .6rem}
+.rejilla{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.rejilla figure{margin:0;background:var(--panel);box-shadow:0 0 0 1px var(--linea)}
+.rejilla figcaption{display:flex;justify-content:space-between;padding:.45rem .65rem;
+  font-size:11px;color:var(--suave);border-top:1px solid var(--linea)}
+.dir{font-variant-numeric:tabular-nums;color:var(--verde)}
+footer{margin-top:5rem;padding-top:1.5rem;border-top:1px solid var(--linea);
+  color:var(--suave);font-size:12px}
+
+/* Aviso de trabajo en curso: tiene que verse antes que las cifras, porque un
+   100% mal leido hace mas dano que no ponerlo. */
+.aviso{background:#3a2a10;border-left:3px solid var(--oro);margin:1.5rem auto;
+  padding:1rem 1.2rem;max-width:900px;border-radius:4px}
+.aviso p{margin:0;color:var(--tinta);font-size:15px;line-height:1.65}
+.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:1.5rem;margin:1.5rem 0}
+.galeria figure{margin:0}
+.galeria img{width:100%;height:auto;image-rendering:pixelated;
+  border:1px solid var(--linea);border-radius:3px}
+.galeria figcaption{color:var(--suave);font-size:13px;margin-top:.5rem}
+td audio{min-width:270px}
+audio{display:block;width:100%;max-width:640px;margin:.75rem 0 1.5rem}
+</style>
+<header class="top">
+  <img src="data:image/png;base64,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" alt="The Black Onyx II">
+  <p class="claim">Search for the Fire Crystal. Here are <b>the eight floors</b>, the twenty-eight spells, the forty creatures, <b>the three phrases the cartridge says</b> and <b>the square you can only enter with your soul</b>.</p>
+  <p class="ficha"><b>ASCII, 1986</b> - <b>By B.P.S.</b> - eight floors - <b>128 KB</b> - <b>MSX</b> - Dump <b>2588b9ad...</b></p>
+</header>
+<p class="ficha" style="border:1px solid var(--oro);padding:.8em 1em;margin:1.5em 0">
+<b>There are no screenshots from another emulator here.</b> Every picture comes from <b>reading the ROM</b> or <b>running it</b> on an emulator of ours.</p>
+<nav><a href="THE-GAME.html">The game</a><a href="THE-MAP.html">The map</a><a href="MAGIC.html">Magic</a><a href="THE-CREATURES.html">The creatures</a><a href="THE-SOUND.html">The sound</a><span style="opacity:.35">|</span><a href="HOW-IT-ENDS.html">How it ends</a><a href="SECRETS.html">Secrets</a><span style="opacity:.35">|</span><a href="THE-TEXTS.html">The texts</a><a href="UNDER-THE-HOOD.html">Under the hood</a><a href="es/" style="margin-left:auto;color:var(--oro)">En castellano</a></nav>
+<section id="numbers">
+  <h2>The cartridge in numbers</h2>
+  <div class="cifras"><div class="cifra"><b>100%</b><span>of the binary explained</span></div><div class="cifra"><b>1,720</b><span>routines and labels</span></div><div class="cifra"><b>43.8%</b><span>of the listing commented</span></div><div class="cifra"><b>30,880</b><span>bytes of code</span></div><div class="cifra"><b>100,192</b><span>bytes of data</span></div><div class="cifra"><b>0</b><span>bytes unidentified</span></div></div>
+</section>
+<section id="pages"><h2>What is inside</h2><div class="hall"><h3>The game</h3><ul><li><a href="THE-GAME.html">The game</a>: keys, town and fights.</li><li><a href="THE-MAP.html">The map</a>: the town and eight floors.</li><li><a href="MAGIC.html">Magic</a>: twenty-eight spells.</li><li><a href="THE-CREATURES.html">The creatures</a>: forty, with their numbers.</li><li><a href="THE-SOUND.html">The sound</a>: three recorded voices.</li></ul></div><div class="hall"><h3>Curiosities</h3><ul><li><a href="HOW-IT-ENDS.html">How it ends</a>: the colours, the word and the Crystal.</li><li><a href="SECRETS.html">Secrets</a>: eight digits and a name.</li></ul></div><div class="hall"><h3>Under the hood</h3><ul><li><a href="THE-TEXTS.html">The texts</a>: from Japanese.</li><li><a href="UNDER-THE-HOOD.html">Under the hood</a>: two games in one place.</li></ul></div></section>
+<footer><p>This is documentation and preservation work: the code and artwork still belong to their authors and to ASCII, and the cartridge image is not distributed.</p></footer>

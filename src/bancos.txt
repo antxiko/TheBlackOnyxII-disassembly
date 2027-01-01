@@ -1,0 +1,87 @@
+# banco desde hasta forma nombre que es
+4 8000 8010 bytes pequeno_0 El del bicho 0, que no existe
+4 8010 8020 bytes pequeno_grem El de los Grem que van detras del primero: forma y color
+4 8020 8030 bytes pequeno_devdog El de los Devdog que van detras del primero: forma y color
+4 8030 8040 bytes pequeno_simian El de los Simian que van detras del primero: forma y color
+4 8040 8050 bytes pequeno_goone El de los Goone que van detras del primero: forma y color
+4 8050 8060 bytes pequeno_undead El de los Undead que van detras del primero: forma y color
+4 8060 8070 bytes pequeno_axeman El de los Axeman que van detras del primero: forma y color
+4 8070 8080 bytes pequeno_grunt El de los Grunt que van detras del primero: forma y color
+4 8080 8090 bytes pequeno_asasin El de los Asasin que van detras del primero: forma y color
+4 8090 80A0 bytes pequeno_talons El de los Talons que van detras del primero: forma y color
+4 80A0 80B0 bytes pequeno_slug El de los Slug que van detras del primero: forma y color
+4 80B0 80C0 bytes pequeno_cornus El de los Cornus que van detras del primero: forma y color
+4 80C0 80D0 bytes pequeno_tick El de los Tick que van detras del primero: forma y color
+4 80D0 80E0 bytes pequeno_trog El de los Trog que van detras del primero: forma y color
+4 80E0 80F0 bytes pequeno_rodent El de los Rodent que van detras del primero: forma y color
+4 80F0 8100 bytes pequeno_gorgon El de los Gorgon que van detras del primero: forma y color
+4 8100 8110 bytes pequeno_lizman El de los Lizman que van detras del primero: forma y color
+4 8110 8120 bytes pequeno_dtetyl El de los Dtetyl que van detras del primero: forma y color
+4 8120 8130 bytes pequeno_locus El de los Locus que van detras del primero: forma y color
+4 8130 8140 bytes pequeno_spect El de los Spect que van detras del primero: forma y color
+4 8140 8150 bytes pequeno_triman El de los Triman que van detras del primero: forma y color
+4 8150 8160 bytes pequeno_scree El de los Scree que van detras del primero: forma y color
+4 8160 8170 bytes pequeno_guard El de los Guard que van detras del primero: forma y color
+4 8170 8180 bytes pequeno_hertic El de los Hertic que van detras del primero: forma y color
+4 8180 8190 bytes pequeno_mantis El de los Mantis que van detras del primero: forma y color
+4 8190 81A0 bytes pequeno_harpy El de los Harpy que van detras del primero: forma y color
+4 81A0 81B0 bytes pequeno_reaper El de los Reaper que van detras del primero: forma y color
+4 81B0 81C0 bytes pequeno_soul El de los Soul que van detras del primero: forma y color
+4 81C0 81D0 bytes pequeno_reptle El de los Reptle que van detras del primero: forma y color
+4 81D0 81E0 bytes pequeno_spirit El de los Spirit que van detras del primero: forma y color
+4 81E0 81F0 bytes pequeno_hupha El de los Hupha que van detras del primero: forma y color
+4 81F0 8200 bytes pequeno_worm El de los Worm que van detras del primero: forma y color
+4 8200 8210 bytes pequeno_shaman El de los Shaman que van detras del primero: forma y color
+4 8210 8220 bytes pequeno_masque El de los Masque que van detras del primero: forma y color
+4 8220 8230 bytes pequeno_mystic El de los Mystic que van detras del primero: forma y color
+4 8230 8240 bytes pequeno_kishna El de los Kishna que van detras del primero: forma y color
+4 8240 8250 bytes pequeno_vulcan El de los Vulcan que van detras del primero: forma y color
+4 8250 8260 bytes pequeno_mage El de los Mage que van detras del primero: forma y color
+4 8260 8270 bytes pequeno_balrog El de los Balrog que van detras del primero: forma y color
+4 8270 8280 bytes pequeno_serpet El de los Serpet que van detras del primero: forma y color
+4 8280 8290 bytes pequeno_eyes El de los Eyes que van detras del primero: forma y color
+4 8290 82B0 bytes sin_usar Dos caracteres mas
+4 82B0 8340 bytes dibujo_grem 3 por 3 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 8340 83D0 bytes dibujo_devdog 3 por 3 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 83D0 84D0 bytes dibujo_simian 4 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 84D0 8590 bytes dibujo_goone 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 8590 8650 bytes dibujo_undead 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 8650 8710 bytes dibujo_axeman 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 8710 87D0 bytes dibujo_grunt 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 87D0 8890 bytes dibujo_asasin 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 8890 8920 bytes dibujo_talons 3 por 3 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 8920 89B0 bytes dibujo_slug 3 por 3 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 89B0 8A40 bytes dibujo_cornus 3 por 3 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 8A40 8AA0 bytes dibujo_tick 3 por 2 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 8AA0 8B60 bytes dibujo_trog 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 8B60 8BF0 bytes dibujo_rodent 3 por 3 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 8BF0 8CB0 bytes dibujo_gorgon 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 8CB0 8D70 bytes dibujo_lizman 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 8D70 8E70 bytes dibujo_dtetyl 4 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 8E70 8F70 bytes dibujo_locus 4 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 8F70 9030 bytes dibujo_spect 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 9030 90C0 bytes dibujo_triman 3 por 3 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 90C0 9150 bytes dibujo_scree 3 por 3 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 9150 9210 bytes dibujo_guard 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 9210 92D0 bytes dibujo_hertic 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 92D0 9390 bytes dibujo_mantis 4 por 3 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 9390 93F0 bytes dibujo_harpy 3 por 2 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 93F0 94B0 bytes dibujo_reaper 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 94B0 9570 bytes dibujo_soul 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 9570 9630 bytes dibujo_reptle 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 9630 96F0 bytes dibujo_spirit 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 96F0 97F0 bytes dibujo_hupha 4 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 97F0 98F0 bytes dibujo_worm 4 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 98F0 99B0 bytes dibujo_shaman 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 99B0 9A40 bytes dibujo_masque 3 por 3 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 9A40 9B00 bytes dibujo_mystic 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 9B00 9BC0 bytes dibujo_kishna 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 9BC0 9C80 bytes dibujo_vulcan 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 9C80 9D40 bytes dibujo_mage 3 por 4 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 9D40 9E80 bytes dibujo_balrog 4 por 5 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 9E80 9F40 bytes dibujo_serpet 4 por 3 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 9F40 9FD0 bytes dibujo_eyes 3 por 3 caracteres, de dieciseis bytes: ocho de forma y ocho de color
+4 9FD0 C000 relleno relleno_4 Sin usar
+5 8000 C000 voz voz_5 32.768 muestras de cuatro bits, la de arriba primero: al encender
+6 8000 C000 voz voz_6 32.768 muestras de cuatro bits, la de arriba primero: al salir a la calle, con el letrero The Temple Awaits!
+7 8000 C000 voz voz_7 32.768 muestras de cuatro bits, la de arriba primero: la leyenda del Cristal de Fuego
